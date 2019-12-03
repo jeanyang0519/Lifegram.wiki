@@ -28,7 +28,7 @@
 | Column Name      | Data Type   | Details               |
 |------------------|-------------|-----------------------|
 | `id`             |integer      | not null, primary key |
-| `user_id`        |string       | not null  index, foreign key |
+| `user_id`        |string       | not null, index, foreign key |
 | `post_id`        |integer      | not null, index, foreign key |
 | `created_at`     | datetime    | not null              |
 | `updated_at`     | datetime    | not null              |
