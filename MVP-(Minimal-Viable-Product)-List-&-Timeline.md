@@ -1,5 +1,3 @@
-# MVP (Minimal Viable Product) List & Timeline
-
 ### 1. Hosting on Heroku (12/09)
 
 ### 2. New account creation, login, and guest/demo login (12/09 - 12/10)
@@ -12,7 +10,7 @@
 ### 4. Likes (12/13 - 12/14)
 * Users will be able to like and unlike photos
 ### 5. Commenting on images (12/15 - 12/16)
-* Users will be able to commenting on photos
+* Users will be able to comment on photos
 ### 6. Following & Photo feed (12/17 - 12/18)
 * Users will be able to follow other users
 * Users will be able to see photos from their following users
