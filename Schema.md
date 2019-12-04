@@ -40,8 +40,8 @@
 |------------------|-------------|-----------------------|
 | `id`             |integer      | not null, primary key |
 | `comment_body`   | string      | not null              |
+| `user_id `       |integer      | not null, index, foreign key |
 | `post_id`        |integer      | not null, index, foreign key |
-| `comment_author_id` |integer   | not null, index, foreign key |
 | `created_at`     | datetime    | not null              |
 | `updated_at`     | datetime    | not null              |
 
@@ -54,4 +54,3 @@
 | `following_id`   |integer      | not null, index, foreign key |
 | `created_at`     | datetime    | not null              |
 | `updated_at`     | datetime    | not null              |
-
