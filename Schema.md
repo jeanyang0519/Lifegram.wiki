@@ -5,6 +5,7 @@
 | `id`          | integer     | not null, primary key |
 | `username`    | string      | not null, index unique|
 | `email`       | string      | not null              |
+| `bio`         | string      | not null              |
 | `password_digest`| string   | not null              |
 | `session_token`| string     | not null, index unique|
 | `created_at`  | datetime    | not null              |
@@ -28,7 +29,29 @@
 | Column Name      | Data Type   | Details               |
 |------------------|-------------|-----------------------|
 | `id`             |integer      | not null, primary key |
-| `user_id`        |string       | not null, index, foreign key |
+| `user_id`        | integer     | not null, index, foreign key |
 | `post_id`        |integer      | not null, index, foreign key |
 | `created_at`     | datetime    | not null              |
 | `updated_at`     | datetime    | not null              |
+
+
+## `comments`
+| Column Name      | Data Type   | Details               |
+|------------------|-------------|-----------------------|
+| `id`             |integer      | not null, primary key |
+| `comment_body`   | string      | not null              |
+| `post_id`        |integer      | not null, index, foreign key |
+| `comment_author_id` |integer   | not null, index, foreign key |
+| `created_at`     | datetime    | not null              |
+| `updated_at`     | datetime    | not null              |
+
+
+## `follower`
+| Column Name      | Data Type   | Details               |
+|------------------|-------------|-----------------------|
+| `id`             |integer      | not null, primary key |
+| `follower_id     | integer     | not null, index, foreign key |
+| `following_id`   |integer      | not null, index, foreign key |
+| `created_at`     | datetime    | not null              |
+| `updated_at`     | datetime    | not null              |
+
