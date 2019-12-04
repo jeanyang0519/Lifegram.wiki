@@ -54,19 +54,19 @@
     },
     comments: {
       1: {
-        commentBody: ""
+        commentBody: "Lol Happy for you:)"
         userId: 1,
-        postId: 1,
+        postId: 2,
       },
       2: {
-        commentBody: ""
-        userId: 2,
-        postId: 1,
-      },
-      3: {
-        commentBody: ""
+        commentBody: "classic Timmy"
         userId: 2,
         postId: 3,
+      },
+      3: {
+        commentBody: "That's so Jean"
+        userId: 3,
+        postId: 1,
       },
     },
     followings: {
