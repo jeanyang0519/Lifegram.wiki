@@ -46,7 +46,7 @@
 | `updated_at`     | datetime    | not null              |
 
 
-## `followers`
+## `followings`
 | Column Name      | Data Type   | Details               |
 |------------------|-------------|-----------------------|
 | `id`             |integer      | not null, primary key |
