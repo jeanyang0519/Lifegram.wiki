@@ -31,12 +31,11 @@
 |------------------|-------------|-----------------------|
 | `id`             |integer      | not null, primary key |
 | `user_id`        | integer     | not null, index, foreign key |
-| `post_id`        |integer      | not null, index, foreign key |
-| `comment_id`     |integer      | not null, index, foreign key |
 | `likeable_type ` |string       | not null              |
 | `likeable_id `   |string       | not null, index, foreign key |
 | `created_at`     | datetime    | not null              |
 | `updated_at`     | datetime    | not null              |
+*`likeable_type ` refers to either `comment_id` or `post_id`
 
 
 ## `comments`
