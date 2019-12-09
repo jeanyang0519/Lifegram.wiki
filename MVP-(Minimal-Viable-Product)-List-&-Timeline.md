@@ -11,7 +11,7 @@
 * Users will be able to like and unlike photos
 ### 5. Commenting on images (12/15 - 12/16)
 * Users will be able to comment on photos
-### 6. Following & Photo feed (12/17 - 12/18)
+### 6. Following & Photo feed (12/17 - 12/20)
 * Users will be able to follow other users
 * Users will be able to see photos from their following users
-### 7. Production README (12/18)
+### 7. Production README (12/20)
