@@ -4,8 +4,9 @@
 | ------------- |-------------| ----------------------|
 | `id`          | integer     | not null, primary key |
 | `username`    | string      | not null, index unique|
-| `email`       | string      | not null              |
-| `bio`         | string      | not null              |
+| `email`       | string      | not null, index unique|
+| `name`        | string      |  optional             |
+| `bio`         | string      |  optional             |
 | `password_digest`| string   | not null              |
 | `session_token`| string     | not null, index unique|
 | `created_at`  | datetime    | not null              |
@@ -31,6 +32,9 @@
 | `id`             |integer      | not null, primary key |
 | `user_id`        | integer     | not null, index, foreign key |
 | `post_id`        |integer      | not null, index, foreign key |
+| `comment_id`     |integer      | not null, index, foreign key |
+| `likeable_type ` |string       | not null              |
+| `likeable_id `   |string       | not null, index, foreign key |
 | `created_at`     | datetime    | not null              |
 | `updated_at`     | datetime    | not null              |
 
@@ -46,11 +50,11 @@
 | `updated_at`     | datetime    | not null              |
 
 
-## `followings`
+## `follows`
 | Column Name      | Data Type   | Details               |
 |------------------|-------------|-----------------------|
 | `id`             |integer      | not null, primary key |
-| `user_id`        | integer     | not null, index, foreign key |
-| `following_id`   |integer      | not null, index, foreign key |
+| `follower_id `        | integer     | not null, index, foreign key |
+| `followee_id `   |integer      | not null, index, foreign key |
 | `created_at`     | datetime    | not null              |
 | `updated_at`     | datetime    | not null              |
