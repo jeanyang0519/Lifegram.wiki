@@ -35,7 +35,7 @@
 | `likeable_id `   |string       | not null, index, foreign key |
 | `created_at`     | datetime    | not null              |
 | `updated_at`     | datetime    | not null              |
-*`likeable_type ` refers to either `comment_id` or `post_id`
+* `likeable_type ` refers to either `comment_id` or `post_id`
 
 
 ## `comments`
