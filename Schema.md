@@ -50,11 +50,11 @@
 | `updated_at`     | datetime    | not null              |
 
 
-## `follows`
+## `followings`
 | Column Name      | Data Type   | Details               |
 |------------------|-------------|-----------------------|
 | `id`             |integer      | not null, primary key |
-| `follower_id `        | integer     | not null, index, foreign key |
+| `follower_id `   | integer     | not null, index, foreign key |
 | `followee_id `   |integer      | not null, index, foreign key |
 | `created_at`     | datetime    | not null              |
 | `updated_at`     | datetime    | not null              |
